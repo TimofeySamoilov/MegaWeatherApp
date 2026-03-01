@@ -1,0 +1,580 @@
+{
+  "exceptions": [
+    {
+      "russian": "москва",
+      "urlPart": "moscow",
+      "lat": "55.7558",
+      "lon": "37.6176"
+    },
+    {
+      "russian": "санкт-петербург",
+      "urlPart": "sankt-peterburg",
+      "lat": "59.9343",
+      "lon": "30.3351"
+    },
+    {
+      "russian": "нижний новгород",
+      "urlPart": "nizhny-novgorod",
+      "lat": "56.326799",
+      "lon": "44.00652"
+    },
+    {
+      "russian": "казань",
+      "urlPart": "kazan",
+      "lat": "55.8304",
+      "lon": "49.0661"
+    },
+    {
+      "russian": "екатеринбург",
+      "urlPart": "yekaterinburg",
+      "lat": "56.8389",
+      "lon": "60.6057"
+    },
+    {
+      "russian": "новосибирск",
+      "urlPart": "novosibirsk",
+      "lat": "55.0302",
+      "lon": "82.9204"
+    },
+    {
+      "russian": "красноярск",
+      "urlPart": "krasnoyarsk",
+      "lat": "56.0097",
+      "lon": "92.7918"
+    },
+    {
+      "russian": "челябинск",
+      "urlPart": "chelyabinsk",
+      "lat": "55.1644",
+      "lon": "61.4368"
+    },
+    {
+      "russian": "уфа",
+      "urlPart": "ufa",
+      "lat": "54.7348",
+      "lon": "55.9579"
+    },
+    {
+      "russian": "самара",
+      "urlPart": "samara",
+      "lat": "53.2415",
+      "lon": "50.2212"
+    },
+    {
+      "russian": "ростов-на-дону",
+      "urlPart": "rostov-na-donu",
+      "lat": "47.2357",
+      "lon": "39.7015"
+    },
+    {
+      "russian": "краснодар",
+      "urlPart": "krasnodar",
+      "lat": "45.0355",
+      "lon": "38.9753"
+    },
+    {
+      "russian": "воронеж",
+      "urlPart": "voronezh",
+      "lat": "51.6755",
+      "lon": "39.2089"
+    },
+    {
+      "russian": "пермь",
+      "urlPart": "perm",
+      "lat": "58.0105",
+      "lon": "56.2502"
+    },
+    {
+      "russian": "волгоград",
+      "urlPart": "volgograd",
+      "lat": "48.7071",
+      "lon": "44.5169"
+    },
+    {
+      "russian": "саратов",
+      "urlPart": "saratov",
+      "lat": "51.5336",
+      "lon": "46.0342"
+    },
+    {
+      "russian": "тюмень",
+      "urlPart": "tyumen",
+      "lat": "57.1535",
+      "lon": "65.5343"
+    },
+    {
+      "russian": "тольятти",
+      "urlPart": "tolyatti",
+      "lat": "53.5078",
+      "lon": "49.4204"
+    },
+    {
+      "russian": "барнаул",
+      "urlPart": "barnaul",
+      "lat": "53.3541",
+      "lon": "83.7697"
+    },
+    {
+      "russian": "ижевск",
+      "urlPart": "izhevsk",
+      "lat": "56.8528",
+      "lon": "53.2115"
+    },
+    {
+      "russian": "махачкала",
+      "urlPart": "makhachkala",
+      "lat": "42.9849",
+      "lon": "47.5047"
+    },
+    {
+      "russian": "хабаровск",
+      "urlPart": "khabarovsk",
+      "lat": "48.4802",
+      "lon": "135.0719"
+    },
+    {
+      "russian": "ульяновск",
+      "urlPart": "ulyanovsk",
+      "lat": "54.3168",
+      "lon": "48.4025"
+    },
+    {
+      "russian": "иркутск",
+      "urlPart": "irkutsk",
+      "lat": "52.2978",
+      "lon": "104.2964"
+    },
+    {
+      "russian": "владивосток",
+      "urlPart": "vladivostok",
+      "lat": "43.1155",
+      "lon": "131.8855"
+    },
+    {
+      "russian": "ярославль",
+      "urlPart": "yaroslavl",
+      "lat": "57.6261",
+      "lon": "39.8845"
+    },
+    {
+      "russian": "кемерово",
+      "urlPart": "kemerovo",
+      "lat": "55.355",
+      "lon": "86.0872"
+    },
+    {
+      "russian": "томск",
+      "urlPart": "tomsk",
+      "lat": "56.4977",
+      "lon": "84.9744"
+    },
+    {
+      "russian": "набережные челны",
+      "urlPart": "naberezhnye-chelny",
+      "lat": "55.7436",
+      "lon": "52.3958"
+    },
+    {
+      "russian": "оренбург",
+      "urlPart": "orenburg",
+      "lat": "51.7727",
+      "lon": "55.0988"
+    },
+    {
+      "russian": "кемерово",
+      "urlPart": "kemerovo",
+      "lat": "55.355",
+      "lon": "86.0872"
+    },
+    {
+      "russian": "рязань",
+      "urlPart": "ryazan",
+      "lat": "54.6095",
+      "lon": "39.7126"
+    },
+    {
+      "russian": "астрахань",
+      "urlPart": "astrakhan",
+      "lat": "46.3477",
+      "lon": "48.0336"
+    },
+    {
+      "russian": "пенза",
+      "urlPart": "penza",
+      "lat": "53.1945",
+      "lon": "45.0195"
+    },
+    {
+      "russian": "липецк",
+      "urlPart": "lipetsk",
+      "lat": "52.6102",
+      "lon": "39.5947"
+    },
+    {
+      "russian": "киров",
+      "urlPart": "kirov",
+      "lat": "58.5966",
+      "lon": "49.6601"
+    },
+    {
+      "russian": "чебоксары",
+      "urlPart": "cheboksary",
+      "lat": "56.1439",
+      "lon": "47.2488"
+    },
+    {
+      "russian": "калининград",
+      "urlPart": "kaliningrad",
+      "lat": "54.7065",
+      "lon": "20.5109"
+    },
+    {
+      "russian": "балашиха",
+      "urlPart": "balashikha",
+      "lat": "55.7963",
+      "lon": "37.9383"
+    },
+    {
+      "russian": "тула",
+      "urlPart": "tula",
+      "lat": "54.196",
+      "lon": "37.6182"
+    },
+    {
+      "russian": "курск",
+      "urlPart": "kursk",
+      "lat": "51.7304",
+      "lon": "36.1926"
+    },
+    {
+      "russian": "сочи",
+      "urlPart": "sochi",
+      "lat": "43.6028",
+      "lon": "39.7342"
+    },
+    {
+      "russian": "тверь",
+      "urlPart": "tver",
+      "lat": "56.8584",
+      "lon": "35.9006"
+    },
+    {
+      "russian": "магнитогорск",
+      "urlPart": "magnitogorsk",
+      "lat": "53.4119",
+      "lon": "58.9696"
+    },
+    {
+      "russian": "иваново",
+      "urlPart": "ivanovo",
+      "lat": "56.9977",
+      "lon": "40.9715"
+    },
+    {
+      "russian": "брянск",
+      "urlPart": "bryansk",
+      "lat": "53.2434",
+      "lon": "34.3644"
+    },
+    {
+      "russian": "белгород",
+      "urlPart": "belgorod",
+      "lat": "50.5956",
+      "lon": "36.5873"
+    },
+    {
+      "russian": "сургут",
+      "urlPart": "surgut",
+      "lat": "61.254",
+      "lon": "73.3962"
+    },
+    {
+      "russian": "владимир",
+      "urlPart": "vladimir",
+      "lat": "56.1366",
+      "lon": "40.3966"
+    },
+    {
+      "russian": "нижний тагил",
+      "urlPart": "nizhny-tagil",
+      "lat": "57.9194",
+      "lon": "59.965"
+    },
+    {
+      "russian": "калуга",
+      "urlPart": "kaluga",
+      "lat": "54.5293",
+      "lon": "36.2754"
+    },
+    {
+      "russian": "чиа",
+      "urlPart": "chita",
+      "lat": "52.0339",
+      "lon": "113.4995"
+    },
+    {
+      "russian": "смоленск",
+      "urlPart": "smolensk",
+      "lat": "54.7826",
+      "lon": "32.0475"
+    },
+    {
+      "russian": "орёл",
+      "urlPart": "orel",
+      "lat": "52.9673",
+      "lon": "36.0696"
+    },
+    {
+      "russian": "волжский",
+      "urlPart": "volzhsky",
+      "lat": "48.7905",
+      "lon": "44.7516"
+    },
+    {
+      "russian": "череповец",
+      "urlPart": "cherepovets",
+      "lat": "59.127",
+      "lon": "37.9246"
+    },
+    {
+      "russian": "владикавказ",
+      "urlPart": "vladikavkaz",
+      "lat": "43.024",
+      "lon": "44.6905"
+    },
+    {
+      "russian": "мурманск",
+      "urlPart": "murmansk",
+      "lat": "68.9696",
+      "lon": "33.0745"
+    },
+    {
+      "russian": "суздаль",
+      "urlPart": "suzdal",
+      "lat": "56.4274",
+      "lon": "40.4466"
+    },
+    {
+      "russian": "петрозаводск",
+      "urlPart": "petrozavodsk",
+      "lat": "61.7849",
+      "lon": "34.3469"
+    },
+    {
+      "russian": "таганрог",
+      "urlPart": "taganrog",
+      "lat": "47.2365",
+      "lon": "38.8969"
+    },
+    {
+      "russian": "кострома",
+      "urlPart": "kostroma",
+      "lat": "57.767",
+      "lon": "40.9264"
+    },
+    {
+      "russian": "комсомольск-на-амуре",
+      "urlPart": "komsomolsk-na-amure",
+      "lat": "50.5499",
+      "lon": "137.0079"
+    },
+    {
+      "russian": "стерлитамак",
+      "urlPart": "sterlitamak",
+      "lat": "53.6302",
+      "lon": "55.9315"
+    },
+    {
+      "russian": "петропавловск-камчатский",
+      "urlPart": "petropavlovsk-kamchatsky",
+      "lat": "53.037",
+      "lon": "158.6559"
+    },
+    {
+      "russian": "йошкар-ола",
+      "urlPart": "yoshkar-ola",
+      "lat": "56.6344",
+      "lon": "47.8999"
+    },
+    {
+      "russian": "назрань",
+      "urlPart": "nazran",
+      "lat": "43.225",
+      "lon": "44.764"
+    },
+    {
+      "russian": "грозный",
+      "urlPart": "grozny",
+      "lat": "43.3179",
+      "lon": "45.6981"
+    },
+    {
+      "russian": "черкесск",
+      "urlPart": "cherkessk",
+      "lat": "44.2264",
+      "lon": "42.0466"
+    },
+    {
+      "russian": "нальчик",
+      "urlPart": "nalchik",
+      "lat": "43.4981",
+      "lon": "43.6189"
+    },
+    {
+      "russian": "майкоп",
+      "urlPart": "maykop",
+      "lat": "44.6098",
+      "lon": "40.1005"
+    },
+    {
+      "russian": "кызыл",
+      "urlPart": "kyzyl",
+      "lat": "51.7205",
+      "lon": "94.4372"
+    },
+    {
+      "russian": "горно-алтайск",
+      "urlPart": "gorno-altaysk",
+      "lat": "51.9582",
+      "lon": "85.9603"
+    },
+    {
+      "russian": "бийск",
+      "urlPart": "biysk",
+      "lat": "52.5414",
+      "lon": "85.2196"
+    },
+    {
+      "russian": "рубцовск",
+      "urlPart": "rubtsovsk",
+      "lat": "51.5013",
+      "lon": "81.2078"
+    },
+    {
+      "russian": "бердск",
+      "urlPart": "berdsk",
+      "lat": "54.7583",
+      "lon": "83.1073"
+    },
+    {
+      "russian": "северодвинск",
+      "urlPart": "severodvinsk",
+      "lat": "64.5585",
+      "lon": "39.8296"
+    },
+    {
+      "russian": "архангельск",
+      "urlPart": "arkhangelsk",
+      "lat": "64.5393",
+      "lon": "40.517"
+    },
+    {
+      "russian": "сыктывкар",
+      "urlPart": "syktyvkar",
+      "lat": "61.6688",
+      "lon": "50.8364"
+    },
+    {
+      "russian": "саранск",
+      "urlPart": "saransk",
+      "lat": "54.1838",
+      "lon": "45.1749"
+    },
+    {
+      "russian": "владивосток",
+      "urlPart": "vladivostok",
+      "lat": "43.1155",
+      "lon": "131.8855"
+    },
+    {
+      "russian": "уссурийск",
+      "urlPart": "ussuriysk",
+      "lat": "43.8029",
+      "lon": "131.9458"
+    },
+    {
+      "russian": "находка",
+      "urlPart": "nakhodka",
+      "lat": "42.824",
+      "lon": "132.8928"
+    },
+    {
+      "russian": "хасавюрт",
+      "urlPart": "khasavyurt",
+      "lat": "43.2461",
+      "lon": "46.5855"
+    },
+    {
+      "russian": "дербент",
+      "urlPart": "derbent",
+      "lat": "42.0579",
+      "lon": "48.2889"
+    },
+    {
+      "russian": "каспийск",
+      "urlPart": "kaspiysk",
+      "lat": "42.8817",
+      "lon": "47.6387"
+    },
+    {
+      "russian": "батайск",
+      "urlPart": "bataysk",
+      "lat": "47.1396",
+      "lon": "39.7518"
+    },
+    {
+      "russian": "новочеркасск",
+      "urlPart": "novocherkassk",
+      "lat": "47.412",
+      "lon": "40.1025"
+    },
+    {
+      "russian": "шахты",
+      "urlPart": "shakhty",
+      "lat": "47.7085",
+      "lon": "40.2159"
+    },
+    {
+      "russian": "элиста",
+      "urlPart": "elista",
+      "lat": "46.3082",
+      "lon": "44.2701"
+    },
+    {
+      "russian": "абакан",
+      "urlPart": "abakan",
+      "lat": "53.7156",
+      "lon": "91.4292"
+    },
+    {
+      "russian": "норильск",
+      "urlPart": "norilsk",
+      "lat": "69.3558",
+      "lon": "88.2187"
+    },
+    {
+      "russian": "ачинск",
+      "urlPart": "achinsk",
+      "lat": "56.2533",
+      "lon": "90.4795"
+    },
+    {
+      "russian": "канск",
+      "urlPart": "kansk",
+      "lat": "56.2017",
+      "lon": "95.7175"
+    },
+    {
+      "russian": "железногорск",
+      "urlPart": "zheleznogorsk",
+      "lat": "56.2511",
+      "lon": "93.532"
+    },
+    {
+      "russian": "зеленогорск",
+      "urlPart": "zelenogorsk",
+      "lat": "56.1125",
+      "lon": "94.5885"
+    }
+  ]
+}
